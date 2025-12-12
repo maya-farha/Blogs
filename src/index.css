@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+      --font-family-sans: "Inter";
+      --color-backgrond: #090d1f;
+      --color-3A31: #1a1a1a;
+      --color-purple:#6941C6;
+      --color-gray66:#667085;
+      --color-grayC0:#C0C5D0;
+      --color-purple7F:#7F56D9
+}
